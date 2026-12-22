@@ -13,7 +13,7 @@ Eight neural networks that make a **simulated** Unitree G1 humanoid dance. Each 
 pip install -r requirements.txt      # Python 3.12, no GPU needed
 python play.py deck_the_halls --view # watch it live
 python play.py all                   # run all eight
-python play.py routine_v4 --delay 8 --lag 8   # slow motors: this one falls
+python play.py routine_v4 --delay 8 --lag 8   # delays the joint loop too: this one falls
 ```
 
 `--video out.mp4` saves a video. On a machine without a screen, put `MUJOCO_GL=egl` in front. On macOS, use `mjpython` in place of `python` for `--view`.
@@ -35,8 +35,12 @@ Joint error is the average distance from the reference dance over all 29 joints.
 
 ## What stands between this and a real G1
 
-1. **Two inputs a real G1 cannot measure directly:** pelvis velocity (`base_lin_vel`) and position in the room (`motion_anchor_pos_b`). They need a state estimator, or a policy trained without them.
-2. **Slow motors break it.** Every dance falls when commands arrive 8 ms late with 8 ms of motor lag.
+These figures come from one run per case, in simulation, with every other sensor perfect. The speed and position tests also had targets arrive 10 ms late. Treat them as rough limits.
+
+1. **Speed.** The policies read pelvis velocity (`base_lin_vel`), which a real G1 cannot measure directly, so it needs a state estimator or a policy trained without it. With a random error of 0.1 m/s in that reading, seven of the eight dances finish. With 0.2 m/s, five do. With 0.4 m/s, none do.
+   They also read position in the room (`motion_anchor_pos_b`), but hardly need it: all eight finish when it jumps by 40 cm, and when it always says the robot is exactly on its mark. They then drift from that mark by up to 32 cm.
+2. **Late commands.** On a real robot the joint loop (`kp`, `kd`) should run in the motor drives, so only the network's targets arrive late. Tested that way, with 3 ms of motor lag, all eight dances finish with targets 20 ms late, seven at 25 ms, five at 30 ms and none at 40 ms. We found no published delay figure for the G1.
+   The delay trials in the table, and `--delay` in `play.py`, are harsher: they delay the joint loop too. Every dance falls there at 8 ms of delay plus 8 ms of motor lag.
 3. **Landings are hard.** Peak forces are 4.5 to 7 times body weight.
 4. **29 joints are needed.** The base G1 has 23 and Unitree lists no secondary development for it, so this needs a G1 EDU with the extra waist and wrist joints.
 
