@@ -22,7 +22,8 @@ def poses(model, qpos, names):
 class Policy:
     """folder holds policy.onnx, policy.json (observation layout, gains, limits) and reference.npz (the dance)."""
 
-    def __init__(self, folder, model):
+    def __init__(self, folder, model, late_ms=0):
+        """late_ms: how long the network's targets take to reach the joint loop. The loop itself stays on time."""
         folder = Path(folder)
         self.meta = c = json.loads((folder / "policy.json").read_text())
         self.reference = dict(np.load(folder / "reference.npz"))
@@ -45,7 +46,8 @@ class Policy:
         self.model, self.data = model, mj.MjData(model)
         self.anchor = model.body(c["anchor_body"]).id
         self.decimation = round(1 / c["policy_hz"] / model.opt.timestep)
-        self.tick, self.last = 0, np.zeros(29)
+        self.tick, self.last, self.late = 0, np.zeros(29), late_ms
+        self.past, self.coming, self.target = {}, [], self.q[0, 7:].copy()
 
     def observe(self, qpos, qvel, step):
         d = self.data
@@ -66,6 +68,11 @@ class Policy:
             "actions": self.last,
             "preview": np.concatenate([self.ahead[min(k + j, len(self.q) - 1)] for j in self.meta["preview_frames"]]),
         }
+        parts["gravity"] = -r.reshape(3, 3)[2]  # which way is down, seen from the pelvis
+        for name, n in self.meta.get("history", {}).items():  # last n readings, oldest first
+            h = self.past.get(name) or [parts[name]] * n
+            self.past[name] = h = [*h[1:], parts[name].copy()]
+            parts[name] = np.concatenate(h)
         return np.concatenate([parts[t["name"]] for t in self.meta["observation"]])
 
     def torque(self, qpos, qvel):
@@ -73,6 +80,8 @@ class Policy:
         if self.tick % self.decimation == 0:
             x = self.observe(qpos, qvel, self.tick // self.decimation).astype(np.float32)
             self.last = self.net.run(None, {self.input: x[None]})[0][0].astype(float)
+            self.coming.append((self.tick + self.late, self.action_offset + self.action_scale * self.last))
+        while self.coming and self.coming[0][0] <= self.tick:
+            self.target = self.coming.pop(0)[1]
         self.tick += 1
-        target = self.action_offset + self.action_scale * self.last
-        return np.clip(self.kp * (target - qpos[7:]) - self.kd * qvel[6:], -self.effort_limit, self.effort_limit)
+        return np.clip(self.kp * (self.target - qpos[7:]) - self.kd * qvel[6:], -self.effort_limit, self.effort_limit)

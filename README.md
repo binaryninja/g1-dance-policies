@@ -1,6 +1,6 @@
 # G1 dance policies
 
-Eight neural networks that make a **simulated** Unitree G1 humanoid dance. Each one was trained with reinforcement learning to follow one dance, and balances using only its 29 joint motors.
+Eight neural networks that make a **simulated** Unitree G1 humanoid dance, plus one experimental network that needs only what a real G1 can sense. Each one was trained with reinforcement learning to follow one dance, and balances using only its 29 joint motors.
 
 ![A simulated G1 dancing](preview.gif)
 
@@ -12,8 +12,9 @@ Eight neural networks that make a **simulated** Unitree G1 humanoid dance. Each 
 ./get_robot.sh                       # Unitree's G1 model, from their GitHub
 pip install -r requirements.txt      # Python 3.12, no GPU needed
 python play.py deck_the_halls --view # watch it live
-python play.py all                   # run all eight
+python play.py all                   # run every dance
 python play.py routine_v4 --delay 8 --lag 8   # delays the joint loop too: this one falls
+python play.py babydoll_experimental --late 40  # commands reach the joints 40 ms late
 ```
 
 `--video out.mp4` saves a video. On a machine without a screen, put `MUJOCO_GL=egl` in front. On macOS, use `mjpython` in place of `python` for `--view`.
@@ -33,9 +34,26 @@ python play.py routine_v4 --delay 8 --lag 8   # delays the joint loop too: this 
 
 Joint error is the average distance from the reference dance over all 29 joints. `all_i_want_money_v2` misses one of its 15 foot lifts. The stress trials change floor friction, body mass, motor strength, slope and motor delay, and push the robot. They use exact robot state with no sensor noise, so they are **not** odds of success on hardware.
 
+## Experimental: a network that copes with late commands
+
+`babydoll_experimental` (15.4 s) reads no speed and no position in the room. It uses the last 0.2 s of joint, gyro and tilt readings instead, and was trained with commands up to 40 ms late.
+
+| Simulated test | Baby Doll, earlier network (not released) | `babydoll_experimental` |
+|---|---|---|
+| Runs finished, targets 40 ms late | 0 of 5 | 5 of 5 |
+| Runs finished, targets 50 ms late | 0 of 5 | 5 of 5 |
+| Runs finished, targets 60 ms late | 0 of 5 | 2 of 5 |
+| Runs finished, tilt reading 4° wrong | 5 of 5 | 3 of 5 |
+| Hardest landing, targets 10 ms late | 6.0 × body weight | 7.6 × |
+| Peak drift across the floor | 21 cm | 67 cm |
+| Joint error | 3.6° | 5.3° |
+| Stress trials passed | 42 of 44 | 43 of 44 |
+
+It is **experimental**: it copes better with late commands, but lands harder and drifts further. Runs use random sensor noise, with a delay that stays the same for the whole run. Landings and drift are averages of five runs. Changing delays have not been tested, and it has not run on a real robot either.
+
 ## What stands between this and a real G1
 
-These figures come from one run per case, in simulation, with every other sensor perfect. The speed and position tests also had targets arrive 10 ms late. Treat them as rough limits.
+These figures come from one run per case, in simulation, with every other sensor perfect, and cover the eight original dances. The speed and position tests also had targets arrive 10 ms late. Treat them as rough limits.
 
 1. **Speed.** The policies read pelvis velocity (`base_lin_vel`), which a real G1 cannot measure directly, so it needs a state estimator or a policy trained without it. With a random error of 0.1 m/s in that reading, seven of the eight dances finish. With 0.2 m/s, five do. With 0.4 m/s, none do.
    They also read position in the room (`motion_anchor_pos_b`), but hardly need it: all eight finish when it jumps by 40 cm, and when it always says the robot is exactly on its mark. They then drift from that mark by up to 32 cm.
@@ -50,7 +68,7 @@ These figures come from one run per case, in simulation, with every other sensor
 
 Each folder in `policies/` has:
 
-- `policy.onnx`: 262 inputs, 29 outputs, run at 50 Hz. Input normalization is inside.
+- `policy.onnx`: 262 inputs (1,150 for the experimental one), 29 outputs, run at 50 Hz. Input normalization is inside.
 - `policy.json`: what each input means, joint order, gains, torque limits and the control law.
 - `reference.npz`: the dance as robot joint angles at 50 Hz. The policy needs it as an input.
 
@@ -63,6 +81,7 @@ The motions were estimated from public dance videos with [ExMR](https://huggingf
 - Himanshu Pingal, Dance Marine: [Jingle Bell Rock Brazil](https://www.youtube.com/watch?v=g_sPN2hl1LQ), [Huss Huss Huss](https://www.youtube.com/watch?v=xn0ML-wfFBQ), [All I Want x Money](https://www.youtube.com/watch?v=39feC5C6D_0), [Non Mi Innamorero](https://www.youtube.com/watch?v=7P289lOMvKc), [Aeroplane](https://www.youtube.com/watch?v=juR0kgKZgAw)
 - Pearse Olufemi: [Deck the Halls](https://www.youtube.com/watch?v=Zz83BP0eqYQ)
 - Zanouji: [47 Shuffle Dance Moves](https://www.youtube.com/watch?v=p2JrE6JICKk), the source of both shuffle mixes
+- Ana Bensig: [Baby Doll](https://www.youtube.com/watch?v=L3UMoHkewSY)
 
 They are not affiliated with this project. If one of these is your dance and you want it removed, open an issue.
 
