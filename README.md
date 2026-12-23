@@ -49,7 +49,7 @@ Joint error is the average distance from the reference dance over all 29 joints.
 | Joint error | 3.6° | 5.3° |
 | Stress trials passed | 42 of 44 | 43 of 44 |
 
-It is **experimental**: it copes better with late commands, but lands harder and drifts further. Runs use random sensor noise, with a delay that stays the same for the whole run. Landings and drift are averages of five runs. Changing delays have not been tested, and it has not run on a real robot either.
+It is **experimental**: it copes better with late commands, but lands harder and drifts further. The runs counted out of five, the landings and the drift use random sensor noise, with a delay that stays the same for the whole run. Landings and drift are averages of five runs. Joint error and the stress trials use exact readings. Changing delays have not been tested, and it has not run on a real robot either.
 
 ## What stands between this and a real G1
 
