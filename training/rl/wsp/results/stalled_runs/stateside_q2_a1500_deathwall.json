@@ -1,0 +1,321 @@
+{
+  "name": "stateside_q2_a1500",
+  "checkpoint": "rl/runs/stateside_q2/best_a/model_1500.pt",
+  "fell": true,
+  "t_fall": 8.868,
+  "fold_leg": "L",
+  "peak_knee_tau_pct_prefall": 43.0,
+  "mean_knee_tau_pct_prefall": 16.4,
+  "peak_hip_tau_pct_prefall": 49.1,
+  "elu_sat_healthy": {
+    "mlp.0": 0.0563,
+    "mlp.2": 0.2236,
+    "mlp.4": 0.0918
+  },
+  "elu_sat_prefall": {
+    "mlp.0": 0.1266,
+    "mlp.2": 0.3991,
+    "mlp.4": 0.1228
+  },
+  "jac_sag_legs_healthy": {
+    "command": 0.2483,
+    "motion_anchor_pos_b": 0.3147,
+    "motion_anchor_ori_b": 0.2631,
+    "base_lin_vel": 0.4401,
+    "base_ang_vel": 0.7381,
+    "joint_pos": 0.4639,
+    "joint_vel": 0.1955,
+    "actions": 0.2529,
+    "preview": 0.1968
+  },
+  "jac_sag_legs_prefall": {
+    "command": 0.1694,
+    "motion_anchor_pos_b": 0.1323,
+    "motion_anchor_ori_b": 0.458,
+    "base_lin_vel": 0.3602,
+    "base_ang_vel": 0.9246,
+    "joint_pos": 0.3057,
+    "joint_vel": 0.2268,
+    "actions": 0.1357,
+    "preview": 0.094
+  },
+  "probe_t_s": 8.72,
+  "knee_resp_to_20deg_buckle_deg": -0.97,
+  "knee_resp_to_20deg_cmd_deg": -1.34,
+  "probes": {
+    "cmd_brace": [
+      {
+        "joint": "right_knee_joint",
+        "idx": 9,
+        "delta_deg": 1.63,
+        "delta_action": 0.081
+      },
+      {
+        "joint": "right_hip_pitch_joint",
+        "idx": 6,
+        "delta_deg": -1.35,
+        "delta_action": -0.0429
+      },
+      {
+        "joint": "left_knee_joint",
+        "idx": 3,
+        "delta_deg": -1.34,
+        "delta_action": -0.0665
+      },
+      {
+        "joint": "waist_roll_joint",
+        "idx": 13,
+        "delta_deg": 1.19,
+        "delta_action": 0.0472
+      },
+      {
+        "joint": "left_hip_roll_joint",
+        "idx": 1,
+        "delta_deg": 1.06,
+        "delta_action": 0.053
+      }
+    ],
+    "buckle": [
+      {
+        "joint": "left_hip_pitch_joint",
+        "idx": 0,
+        "delta_deg": -6.46,
+        "delta_action": -0.2058
+      },
+      {
+        "joint": "left_ankle_pitch_joint",
+        "idx": 4,
+        "delta_deg": -5.36,
+        "delta_action": -0.2134
+      },
+      {
+        "joint": "waist_pitch_joint",
+        "idx": 14,
+        "delta_deg": 4.11,
+        "delta_action": 0.1634
+      },
+      {
+        "joint": "left_elbow_joint",
+        "idx": 18,
+        "delta_deg": -1.94,
+        "delta_action": -0.077
+      },
+      {
+        "joint": "right_hip_roll_joint",
+        "idx": 7,
+        "delta_deg": 1.51,
+        "delta_action": 0.075
+      }
+    ],
+    "vz_sink": [
+      {
+        "joint": "left_hip_roll_joint",
+        "idx": 1,
+        "delta_deg": 6.1,
+        "delta_action": 0.3035
+      },
+      {
+        "joint": "waist_roll_joint",
+        "idx": 13,
+        "delta_deg": 5.71,
+        "delta_action": 0.2273
+      },
+      {
+        "joint": "right_hip_pitch_joint",
+        "idx": 6,
+        "delta_deg": -5.41,
+        "delta_action": -0.1725
+      },
+      {
+        "joint": "left_hip_yaw_joint",
+        "idx": 2,
+        "delta_deg": -4.46,
+        "delta_action": -0.142
+      },
+      {
+        "joint": "left_ankle_roll_joint",
+        "idx": 5,
+        "delta_deg": 3.47,
+        "delta_action": 0.138
+      }
+    ],
+    "preview_tall": [
+      {
+        "joint": "left_ankle_pitch_joint",
+        "idx": 4,
+        "delta_deg": 6.89,
+        "delta_action": 0.2741
+      },
+      {
+        "joint": "left_hip_yaw_joint",
+        "idx": 2,
+        "delta_deg": -4.47,
+        "delta_action": -0.1425
+      },
+      {
+        "joint": "right_knee_joint",
+        "idx": 9,
+        "delta_deg": 4.4,
+        "delta_action": 0.2192
+      },
+      {
+        "joint": "right_hip_pitch_joint",
+        "idx": 6,
+        "delta_deg": -4.28,
+        "delta_action": -0.1363
+      },
+      {
+        "joint": "right_ankle_pitch_joint",
+        "idx": 10,
+        "delta_deg": 3.51,
+        "delta_action": 0.1397
+      }
+    ]
+  },
+  "trace": [
+    {
+      "t": 8.46,
+      "pel_z": 0.778,
+      "ref_pel_z": 0.78,
+      "fz_L_bw": 0.72,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 27.5,
+      "ref_kneeL_deg": 27.4,
+      "tau_kneeL_nm": -28.8,
+      "kneeR_deg": 5.0,
+      "ref_kneeR_deg": 6.5,
+      "tau_kneeR_nm": 4.7
+    },
+    {
+      "t": 8.5,
+      "pel_z": 0.769,
+      "ref_pel_z": 0.779,
+      "fz_L_bw": 0.64,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 34.2,
+      "ref_kneeL_deg": 26.5,
+      "tau_kneeL_nm": -31.1,
+      "kneeR_deg": 5.1,
+      "ref_kneeR_deg": 3.8,
+      "tau_kneeR_nm": 5.6
+    },
+    {
+      "t": 8.54,
+      "pel_z": 0.757,
+      "ref_pel_z": 0.776,
+      "fz_L_bw": 0.63,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 39.8,
+      "ref_kneeL_deg": 26.5,
+      "tau_kneeL_nm": -37.5,
+      "kneeR_deg": 7.4,
+      "ref_kneeR_deg": 2.4,
+      "tau_kneeR_nm": 8.3
+    },
+    {
+      "t": 8.58,
+      "pel_z": 0.748,
+      "ref_pel_z": 0.77,
+      "fz_L_bw": 0.72,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 43.8,
+      "ref_kneeL_deg": 27.2,
+      "tau_kneeL_nm": -49.0,
+      "kneeR_deg": 14.4,
+      "ref_kneeR_deg": 5.4,
+      "tau_kneeR_nm": 8.2
+    },
+    {
+      "t": 8.62,
+      "pel_z": 0.744,
+      "ref_pel_z": 0.764,
+      "fz_L_bw": 0.9,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 44.9,
+      "ref_kneeL_deg": 28.0,
+      "tau_kneeL_nm": -51.6,
+      "kneeR_deg": 30.4,
+      "ref_kneeR_deg": 15.8,
+      "tau_kneeR_nm": 7.7
+    },
+    {
+      "t": 8.66,
+      "pel_z": 0.75,
+      "ref_pel_z": 0.766,
+      "fz_L_bw": 0.99,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 44.2,
+      "ref_kneeL_deg": 27.1,
+      "tau_kneeL_nm": -41.3,
+      "kneeR_deg": 54.2,
+      "ref_kneeR_deg": 36.3,
+      "tau_kneeR_nm": 3.7
+    },
+    {
+      "t": 8.7,
+      "pel_z": 0.762,
+      "ref_pel_z": 0.771,
+      "fz_L_bw": 1.03,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 42.9,
+      "ref_kneeL_deg": 26.2,
+      "tau_kneeL_nm": -24.3,
+      "kneeR_deg": 79.5,
+      "ref_kneeR_deg": 64.4,
+      "tau_kneeR_nm": -2.8
+    },
+    {
+      "t": 8.74,
+      "pel_z": 0.777,
+      "ref_pel_z": 0.78,
+      "fz_L_bw": 1.55,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 42.0,
+      "ref_kneeL_deg": 24.3,
+      "tau_kneeL_nm": -28.2,
+      "kneeR_deg": 100.3,
+      "ref_kneeR_deg": 94.5,
+      "tau_kneeR_nm": 5.1
+    },
+    {
+      "t": 8.78,
+      "pel_z": 0.784,
+      "ref_pel_z": 0.79,
+      "fz_L_bw": 1.21,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 44.3,
+      "ref_kneeL_deg": 21.2,
+      "tau_kneeL_nm": -36.6,
+      "kneeR_deg": 119.7,
+      "ref_kneeR_deg": 123.3,
+      "tau_kneeR_nm": -2.0
+    },
+    {
+      "t": 8.82,
+      "pel_z": 0.791,
+      "ref_pel_z": 0.812,
+      "fz_L_bw": 1.02,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 40.4,
+      "ref_kneeL_deg": 16.8,
+      "tau_kneeL_nm": -23.5,
+      "kneeR_deg": 138.7,
+      "ref_kneeR_deg": 146.5,
+      "tau_kneeR_nm": -7.0
+    },
+    {
+      "t": 8.86,
+      "pel_z": 0.794,
+      "ref_pel_z": 0.822,
+      "fz_L_bw": 0.84,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 30.9,
+      "ref_kneeL_deg": 12.3,
+      "tau_kneeL_nm": -4.0,
+      "kneeR_deg": 150.4,
+      "ref_kneeR_deg": 158.0,
+      "tau_kneeR_nm": -9.1
+    }
+  ],
+  "pressure_report": "2.52-2.72 s  up to 11 cm outside, load 1.0 BW, friction 0.2\n2.78-2.84 s  up to 43 cm outside, load 0.9 BW, friction 0.5\n3.10-3.12 s  up to 9 cm outside, load 0.6 BW, friction 0.4\n3.16-3.16 s  up to 8 cm outside, load 0.8 BW, friction 0.3\n4.26-4.28 s  up to 52 cm outside, load 0.6 BW, friction 0.8\n4.32-4.34 s  up to 15 cm outside, load 1.0 BW, friction 0.2\n4.48-4.50 s  up to 5 cm outside, load 1.2 BW, friction 0.2\n4.58-4.60 s  up to 7 cm outside, load 1.0 BW, friction 0.2\n4.68-4.68 s  up to 4 cm outside, load 0.7 BW, friction 0.3\n4.74-4.74 s  up to 6 cm outside, load 0.9 BW, friction 0.2\n4.82-4.88 s  up to 13 cm outside, load 0.6 BW, friction 0.3\n4.94-4.94 s  up to 5 cm outside, load 1.1 BW, friction 0.1\n5.20-5.22 s  up to 18 cm outside, load 0.9 BW, friction 0.4\n5.26-5.30 s  up to 13 cm outside, load 0.7 BW, friction 0.3\n5.34-5.36 s  up to 14 cm outside, load 0.6 BW, friction 0.3\n5.64-5.72 s  up to 17 cm outside, load 1.1 BW, friction 0.3\n5.76-5.78 s  up to 13 cm outside, load 0.7 BW, friction 0.4\n5.88-5.88 s  up to 4 cm outside, load 1.1 BW, friction 0.3\n5.94-5.94 s  up to 4 cm outside, load 1.1 BW, friction 0.2\n6.16-6.30 s  up to 16 cm outside, load 1.0 BW, friction 0.3\n6.34-6.34 s  up to 5 cm outside, load 0.8 BW, friction 0.1\n6.56-6.58 s  up to 6 cm outside, load 0.8 BW, friction 0.3\n6.62-6.62 s  up to 8 cm outside, load 1.2 BW, friction 0.4\n6.70-6.72 s  up to 16 cm outside, load 1.2 BW, friction 0.5\n6.78-6.90 s  up to 22 cm outside, load 1.1 BW, friction 0.4\n6.96-6.98 s  up to 7 cm outside, load 1.6 BW, friction 0.2\n7.06-7.06 s  up to 6 cm outside, load 1.1 BW, friction 0.2\n7.26-7.26 s  up to 5 cm outside, load 1.0 BW, friction 0.1\n7.32-7.56 s  up to 26 cm outside, load 1.1 BW, friction 0.4\n8.22-8.26 s  up to 18 cm outside, load 0.9 BW, friction 0.4\n8.30-8.38 s  up to 23 cm outside, load 1.3 BW, friction 0.6\n8.54-8.66 s  up to 10 cm outside, load 1.5 BW, friction 0.4\n8.72-8.74 s  up to 7 cm outside, load 1.5 BW, friction 0.2\n8.78-8.84 s  up to 17 cm outside, load 0.9 BW, friction 0.9\n8.88-8.92 s  up to 12 cm outside, load 0.9 BW, friction 0.3\n10.18-10.18 s  up to 8 cm outside, load 1.2 BW, friction 0.7\n10.28-10.28 s  up to 11 cm outside, load 0.6 BW, friction 0.4\n10.34-10.36 s  up to 16 cm outside, load 1.0 BW, friction 0.3\n10.46-10.46 s  up to 13 cm outside, load 1.3 BW, friction 0.0\n10.68-10.70 s  up to 7 cm outside, load 0.8 BW, friction 0.3\n10.76-10.76 s  up to 4 cm outside, load 1.1 BW, friction 0.1\n10.94-11.14 s  up to 22 cm outside, load 1.2 BW, friction 0.5\n11.18-11.20 s  up to 7 cm outside, load 0.7 BW, friction 0.3\n11.26-11.28 s  up to 6 cm outside, load 1.2 BW, friction 0.2\n11.46-11.46 s  up to 4 cm outside, load 1.4 BW, friction 0.2\n11.54-11.56 s  up to 12 cm outside, load 0.6 BW, friction 0.4\n11.62-11.64 s  up to 11 cm outside, load 0.7 BW, friction 0.2\n11.68-11.72 s  up to 13 cm outside, load 1.0 BW, friction 0.3\n11.76-11.78 s  up to 15 cm outside, load 1.4 BW, friction 0.4\n12.02-12.04 s  up to 23 cm outside, load 0.9 BW, friction 0.6\n12.10-12.12 s  up to 19 cm outside, load 0.5 BW, friction 0.4\n12.50-12.50 s  up to 29 cm outside, load 0.5 BW, friction 0.4\n12.56-12.58 s  up to 10 cm outside, load 1.1 BW, friction 0.3\n13.32-13.32 s  up to 7 cm outside, load 0.8 BW, friction 0.7\n13.36-13.38 s  up to 18 cm outside, load 0.8 BW, friction 0.9\n13.64-13.64 s  up to 11 cm outside, load 0.8 BW, friction 0.9\n13.92-13.96 s  up to 9 cm outside, load 1.0 BW, friction 0.2\n14.26-14.26 s  up to 9 cm outside, load 1.0 BW, friction 0.6\n14.30-14.32 s  up to 9 cm outside, load 1.1 BW, friction 0.4\n14.54-14.56 s  up to 11 cm outside, load 0.8 BW, friction 0.2\n14.60-14.62 s  up to 9 cm outside, load 0.8 BW, friction 0.2\n16.08-16.08 s  up to 5 cm outside, load 1.0 BW, friction 0.1\n20.18-20.20 s  up to 7 cm outside, load 1.0 BW, friction 0.3\n20.26-20.26 s  up to 18 cm outside, load 1.0 BW, friction 1.2\n20.30-20.30 s  up to 13 cm outside, load 0.7 BW, friction 1.0\n20.36-20.38 s  up to 44 cm outside, load 1.0 BW, friction 0.3\n20.44-20.46 s  up to 38 cm outside, load 1.7 BW, friction 0.3\n20.50-20.54 s  up to 7 cm outside, load 1.5 BW, friction 0.3"
+}

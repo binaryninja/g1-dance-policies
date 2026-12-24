@@ -1,4 +1,5 @@
-MIT License (code: *.py, *.sh). The policies and motions in policies/ are under LICENSE-MODELS.
+MIT License (code: *.py, *.sh). The policies and motions in policies/, and the policies, checkpoints,
+search spaces and motions in training/ (*.onnx, *.pt, *.npz, *.npy, policy.json), are under LICENSE-MODELS.
 
 Copyright (c) 2026 binaryninja
 

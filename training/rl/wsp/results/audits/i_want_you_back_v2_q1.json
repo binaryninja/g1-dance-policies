@@ -1,0 +1,652 @@
+{
+  "checkpoint": "rl/runs/i_want_you_back_v2_q1/best_b/model_1750.pt",
+  "policy_json": "rl/runs/i_want_you_back_v2_q1/best_b/export/policy.json",
+  "n_frames": 802,
+  "window_s": [
+    0.0,
+    16.02
+  ],
+  "layers": {
+    "mlp.0": {
+      "shape": [
+        512,
+        262
+      ],
+      "weight_eff_rank": 219.67,
+      "act_eff_rank": 118.08,
+      "frac_z_neg2": 0.0504,
+      "frac_dead_neurons": 0
+    },
+    "mlp.2": {
+      "shape": [
+        256,
+        512
+      ],
+      "weight_eff_rank": 209.09,
+      "act_eff_rank": 98.14,
+      "frac_z_neg2": 0.2285,
+      "frac_dead_neurons": 0
+    },
+    "mlp.4": {
+      "shape": [
+        128,
+        256
+      ],
+      "weight_eff_rank": 112.17,
+      "act_eff_rank": 61.96,
+      "frac_z_neg2": 0.1094,
+      "frac_dead_neurons": 0
+    },
+    "mlp.6": {
+      "shape": [
+        29,
+        128
+      ],
+      "weight_eff_rank": 27.49
+    }
+  },
+  "impacts": {
+    "mlp.4": {
+      "min": 0.15591,
+      "median": 1.41405,
+      "max": 3.81791,
+      "max_over_min": 24.49,
+      "lowest_16": [
+        16,
+        21,
+        105,
+        90,
+        44,
+        94,
+        107,
+        125,
+        109,
+        64,
+        76,
+        57,
+        68,
+        8,
+        103,
+        0
+      ],
+      "lowest_16_vals": [
+        0.15591,
+        0.3466,
+        0.36461,
+        0.37179,
+        0.38248,
+        0.47004,
+        0.6231,
+        0.67101,
+        0.67966,
+        0.71821,
+        0.81326,
+        0.84381,
+        0.84737,
+        0.84755,
+        0.87999,
+        0.89113
+      ],
+      "highest_8": [
+        85,
+        127,
+        43,
+        47,
+        69,
+        1,
+        60,
+        65
+      ]
+    },
+    "mlp.2": {
+      "min": 0.14064,
+      "median": 0.92656,
+      "max": 2.62937,
+      "max_over_min": 18.7,
+      "lowest_16": [
+        218,
+        108,
+        106,
+        76,
+        96,
+        2,
+        217,
+        66,
+        21,
+        250,
+        50,
+        205,
+        72,
+        190,
+        220,
+        177
+      ],
+      "lowest_16_vals": [
+        0.14064,
+        0.14767,
+        0.22329,
+        0.23539,
+        0.26566,
+        0.29462,
+        0.33732,
+        0.36426,
+        0.41419,
+        0.44994,
+        0.45502,
+        0.46651,
+        0.53417,
+        0.53484,
+        0.54206,
+        0.55782
+      ],
+      "highest_8": [
+        105,
+        142,
+        212,
+        110,
+        198,
+        118,
+        1,
+        135
+      ]
+    },
+    "mlp.0": {
+      "min": 0.32226,
+      "median": 0.53513,
+      "max": 1.07523,
+      "max_over_min": 3.34,
+      "lowest_16": [
+        201,
+        274,
+        286,
+        118,
+        424,
+        106,
+        128,
+        29,
+        60,
+        304,
+        363,
+        432,
+        372,
+        390,
+        503,
+        349
+      ],
+      "lowest_16_vals": [
+        0.32226,
+        0.33395,
+        0.34158,
+        0.34425,
+        0.35625,
+        0.3601,
+        0.36036,
+        0.36164,
+        0.36357,
+        0.36783,
+        0.36812,
+        0.36934,
+        0.3695,
+        0.37757,
+        0.37816,
+        0.37899
+      ],
+      "highest_8": [
+        381,
+        458,
+        205,
+        228,
+        240,
+        415,
+        95,
+        125
+      ]
+    }
+  },
+  "jacobian_by_term": {
+    "command": {
+      "total_std_scaled": 68.9276,
+      "per_dim_std_scaled": 1.1884,
+      "per_dim_raw": 5.6126
+    },
+    "motion_anchor_pos_b": {
+      "total_std_scaled": 0.6502,
+      "per_dim_std_scaled": 0.2167,
+      "per_dim_raw": 7.5294
+    },
+    "motion_anchor_ori_b": {
+      "total_std_scaled": 4.407,
+      "per_dim_std_scaled": 0.7345,
+      "per_dim_raw": 10.1388
+    },
+    "base_lin_vel": {
+      "total_std_scaled": 5.9307,
+      "per_dim_std_scaled": 1.9769,
+      "per_dim_raw": 7.2773
+    },
+    "base_ang_vel": {
+      "total_std_scaled": 7.9142,
+      "per_dim_std_scaled": 2.6381,
+      "per_dim_raw": 2.3297
+    },
+    "joint_pos": {
+      "total_std_scaled": 53.2737,
+      "per_dim_std_scaled": 1.837,
+      "per_dim_raw": 7.81
+    },
+    "joint_vel": {
+      "total_std_scaled": 31.7281,
+      "per_dim_std_scaled": 1.0941,
+      "per_dim_raw": 0.5632
+    },
+    "actions": {
+      "total_std_scaled": 24.0265,
+      "per_dim_std_scaled": 0.8285,
+      "per_dim_raw": 0.9278
+    },
+    "preview": {
+      "total_std_scaled": 93.4003,
+      "per_dim_std_scaled": 0.9157,
+      "per_dim_raw": 7.6287
+    }
+  },
+  "jacobian_per_dim_by_group": {
+    "legs": {
+      "command": 0.5501,
+      "motion_anchor_pos_b": 0.1216,
+      "motion_anchor_ori_b": 0.4255,
+      "base_lin_vel": 1.2602,
+      "base_ang_vel": 1.6864,
+      "joint_pos": 0.8964,
+      "joint_vel": 0.516,
+      "actions": 0.3558,
+      "preview": 0.4092
+    },
+    "sagittal_legs": {
+      "command": 0.3437,
+      "motion_anchor_pos_b": 0.0709,
+      "motion_anchor_ori_b": 0.2445,
+      "base_lin_vel": 0.8194,
+      "base_ang_vel": 1.0558,
+      "joint_pos": 0.5539,
+      "joint_vel": 0.3111,
+      "actions": 0.2084,
+      "preview": 0.2483
+    },
+    "waist": {
+      "command": 0.1349,
+      "motion_anchor_pos_b": 0.0254,
+      "motion_anchor_ori_b": 0.0978,
+      "base_lin_vel": 0.234,
+      "base_ang_vel": 0.3503,
+      "joint_pos": 0.2488,
+      "joint_vel": 0.145,
+      "actions": 0.09,
+      "preview": 0.1101
+    },
+    "arms": {
+      "command": 0.5035,
+      "motion_anchor_pos_b": 0.0698,
+      "motion_anchor_ori_b": 0.2112,
+      "base_lin_vel": 0.4827,
+      "base_ang_vel": 0.6014,
+      "joint_pos": 0.6918,
+      "joint_vel": 0.4331,
+      "actions": 0.3827,
+      "preview": 0.3964
+    },
+    "wrists": {
+      "command": 0.1533,
+      "motion_anchor_pos_b": 0.0295,
+      "motion_anchor_ori_b": 0.0833,
+      "base_lin_vel": 0.1989,
+      "base_ang_vel": 0.2138,
+      "joint_pos": 0.2973,
+      "joint_vel": 0.1371,
+      "actions": 0.1714,
+      "preview": 0.1277
+    }
+  },
+  "top_last_hidden_neurons": {
+    "sagittal_legs": [
+      {
+        "neuron": 127,
+        "group_impact": 0.9207,
+        "top_features": [
+          {
+            "col": 153,
+            "name": "prev_a[right_shoulder_pitch_joint]",
+            "r": 0.779
+          },
+          {
+            "col": 95,
+            "name": "q[right_shoulder_pitch_joint]",
+            "r": 0.768
+          },
+          {
+            "col": 22,
+            "name": "cmd_q[right_shoulder_pitch_joint]",
+            "r": 0.767
+          }
+        ]
+      },
+      {
+        "neuron": 59,
+        "group_impact": 0.887,
+        "top_features": [
+          {
+            "col": 134,
+            "name": "prev_a[left_knee_joint]",
+            "r": -0.447
+          },
+          {
+            "col": 60,
+            "name": "anchor_pos_z",
+            "r": 0.413
+          },
+          {
+            "col": 193,
+            "name": "prev+5.r_ankle_z",
+            "r": 0.354
+          }
+        ]
+      },
+      {
+        "neuron": 69,
+        "group_impact": 0.8251,
+        "top_features": [
+          {
+            "col": 140,
+            "name": "prev_a[right_knee_joint]",
+            "r": 0.664
+          },
+          {
+            "col": 193,
+            "name": "prev+5.r_ankle_z",
+            "r": 0.624
+          },
+          {
+            "col": 169,
+            "name": "prev+5.q[right_knee_joint]",
+            "r": 0.615
+          }
+        ]
+      },
+      {
+        "neuron": 1,
+        "group_impact": 0.722,
+        "top_features": [
+          {
+            "col": 156,
+            "name": "prev_a[right_elbow_joint]",
+            "r": -0.817
+          },
+          {
+            "col": 185,
+            "name": "prev+5.q[right_elbow_joint]",
+            "r": -0.788
+          },
+          {
+            "col": 25,
+            "name": "cmd_q[right_elbow_joint]",
+            "r": -0.778
+          }
+        ]
+      },
+      {
+        "neuron": 7,
+        "group_impact": 0.7122,
+        "top_features": [
+          {
+            "col": 192,
+            "name": "prev+5.l_ankle_z",
+            "r": 0.848
+          },
+          {
+            "col": 163,
+            "name": "prev+5.q[left_knee_joint]",
+            "r": 0.709
+          },
+          {
+            "col": 134,
+            "name": "prev_a[left_knee_joint]",
+            "r": 0.696
+          }
+        ]
+      },
+      {
+        "neuron": 80,
+        "group_impact": 0.6945,
+        "top_features": [
+          {
+            "col": 134,
+            "name": "prev_a[left_knee_joint]",
+            "r": -0.497
+          },
+          {
+            "col": 204,
+            "name": "prev+10.q[right_ankle_pitch_joint]",
+            "r": 0.391
+          },
+          {
+            "col": 131,
+            "name": "prev_a[left_hip_pitch_joint]",
+            "r": 0.373
+          }
+        ]
+      },
+      {
+        "neuron": 11,
+        "group_impact": 0.6908,
+        "top_features": [
+          {
+            "col": 140,
+            "name": "prev_a[right_knee_joint]",
+            "r": 0.649
+          },
+          {
+            "col": 193,
+            "name": "prev+5.r_ankle_z",
+            "r": 0.606
+          },
+          {
+            "col": 82,
+            "name": "q[right_knee_joint]",
+            "r": 0.591
+          }
+        ]
+      },
+      {
+        "neuron": 98,
+        "group_impact": 0.6494,
+        "top_features": [
+          {
+            "col": 193,
+            "name": "prev+5.r_ankle_z",
+            "r": 0.786
+          },
+          {
+            "col": 140,
+            "name": "prev_a[right_knee_joint]",
+            "r": 0.772
+          },
+          {
+            "col": 169,
+            "name": "prev+5.q[right_knee_joint]",
+            "r": 0.732
+          }
+        ]
+      }
+    ],
+    "arms": [
+      {
+        "neuron": 85,
+        "group_impact": 2.25,
+        "top_features": [
+          {
+            "col": 24,
+            "name": "cmd_q[right_shoulder_yaw_joint]",
+            "r": -0.822
+          },
+          {
+            "col": 155,
+            "name": "prev_a[right_shoulder_yaw_joint]",
+            "r": -0.817
+          },
+          {
+            "col": 97,
+            "name": "q[right_shoulder_yaw_joint]",
+            "r": -0.814
+          }
+        ]
+      },
+      {
+        "neuron": 43,
+        "group_impact": 1.7752,
+        "top_features": [
+          {
+            "col": 18,
+            "name": "cmd_q[left_elbow_joint]",
+            "r": -0.818
+          },
+          {
+            "col": 91,
+            "name": "q[left_elbow_joint]",
+            "r": -0.8
+          },
+          {
+            "col": 149,
+            "name": "prev_a[left_elbow_joint]",
+            "r": -0.795
+          }
+        ]
+      },
+      {
+        "neuron": 127,
+        "group_impact": 1.3269,
+        "top_features": [
+          {
+            "col": 153,
+            "name": "prev_a[right_shoulder_pitch_joint]",
+            "r": 0.779
+          },
+          {
+            "col": 95,
+            "name": "q[right_shoulder_pitch_joint]",
+            "r": 0.768
+          },
+          {
+            "col": 22,
+            "name": "cmd_q[right_shoulder_pitch_joint]",
+            "r": 0.767
+          }
+        ]
+      },
+      {
+        "neuron": 60,
+        "group_impact": 1.3266,
+        "top_features": [
+          {
+            "col": 156,
+            "name": "prev_a[right_elbow_joint]",
+            "r": -0.725
+          },
+          {
+            "col": 25,
+            "name": "cmd_q[right_elbow_joint]",
+            "r": -0.715
+          },
+          {
+            "col": 185,
+            "name": "prev+5.q[right_elbow_joint]",
+            "r": -0.715
+          }
+        ]
+      },
+      {
+        "neuron": 74,
+        "group_impact": 1.2915,
+        "top_features": [
+          {
+            "col": 17,
+            "name": "cmd_q[left_shoulder_yaw_joint]",
+            "r": -0.617
+          },
+          {
+            "col": 90,
+            "name": "q[left_shoulder_yaw_joint]",
+            "r": -0.612
+          },
+          {
+            "col": 157,
+            "name": "prev_a[right_wrist_roll_joint]",
+            "r": -0.603
+          }
+        ]
+      },
+      {
+        "neuron": 47,
+        "group_impact": 1.2702,
+        "top_features": [
+          {
+            "col": 76,
+            "name": "q[left_knee_joint]",
+            "r": 0.676
+          },
+          {
+            "col": 3,
+            "name": "cmd_q[left_knee_joint]",
+            "r": 0.659
+          },
+          {
+            "col": 134,
+            "name": "prev_a[left_knee_joint]",
+            "r": 0.647
+          }
+        ]
+      },
+      {
+        "neuron": 87,
+        "group_impact": 1.1985,
+        "top_features": [
+          {
+            "col": 178,
+            "name": "prev+5.q[left_elbow_joint]",
+            "r": -0.624
+          },
+          {
+            "col": 97,
+            "name": "q[right_shoulder_yaw_joint]",
+            "r": -0.622
+          },
+          {
+            "col": 24,
+            "name": "cmd_q[right_shoulder_yaw_joint]",
+            "r": -0.621
+          }
+        ]
+      },
+      {
+        "neuron": 32,
+        "group_impact": 1.1887,
+        "top_features": [
+          {
+            "col": 158,
+            "name": "prev_a[right_wrist_pitch_joint]",
+            "r": 0.635
+          },
+          {
+            "col": 100,
+            "name": "q[right_wrist_pitch_joint]",
+            "r": 0.622
+          },
+          {
+            "col": 159,
+            "name": "prev_a[right_wrist_yaw_joint]",
+            "r": -0.604
+          }
+        ]
+      }
+    ]
+  }
+}

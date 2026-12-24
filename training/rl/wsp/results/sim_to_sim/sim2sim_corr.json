@@ -1,0 +1,10 @@
+{
+  "n_total": 32,
+  "n_actual_flip": 31,
+  "rho_land_bw_all": 0.06158922214483965,
+  "rho_land_bw_ok": 0.07803206007999436,
+  "rho_fast_td_vs_bw_ok": 0.10726887845621964,
+  "rho_fast_td_vs_ma20_ok": 0.37705414043821567,
+  "rho_land_bw_vs_ma20_ok": 0.013106159961756158,
+  "rho_sc_ok": 0.058770213469869305
+}

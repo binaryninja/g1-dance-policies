@@ -1,0 +1,321 @@
+{
+  "name": "aero2_a750",
+  "checkpoint": "rl/runs/aero2/at_a750/model_750.pt",
+  "fell": true,
+  "t_fall": 9.877,
+  "fold_leg": "R",
+  "peak_knee_tau_pct_prefall": 40.2,
+  "mean_knee_tau_pct_prefall": 14.5,
+  "peak_hip_tau_pct_prefall": 23.8,
+  "elu_sat_healthy": {
+    "mlp.0": 0.0267,
+    "mlp.2": 0.1617,
+    "mlp.4": 0.0573
+  },
+  "elu_sat_prefall": {
+    "mlp.0": 0.0669,
+    "mlp.2": 0.2239,
+    "mlp.4": 0.0728
+  },
+  "jac_sag_legs_healthy": {
+    "command": 0.2785,
+    "motion_anchor_pos_b": 0.0274,
+    "motion_anchor_ori_b": 0.1746,
+    "base_lin_vel": 0.5349,
+    "base_ang_vel": 0.7145,
+    "joint_pos": 0.4654,
+    "joint_vel": 0.231,
+    "actions": 0.1808,
+    "preview": 0.202
+  },
+  "jac_sag_legs_prefall": {
+    "command": 0.161,
+    "motion_anchor_pos_b": 0.0251,
+    "motion_anchor_ori_b": 0.3407,
+    "base_lin_vel": 0.5876,
+    "base_ang_vel": 1.3235,
+    "joint_pos": 0.29,
+    "joint_vel": 0.2634,
+    "actions": 0.1536,
+    "preview": 0.1035
+  },
+  "probe_t_s": 9.74,
+  "knee_resp_to_20deg_buckle_deg": -2.37,
+  "knee_resp_to_20deg_cmd_deg": -4.84,
+  "probes": {
+    "cmd_brace": [
+      {
+        "joint": "right_knee_joint",
+        "idx": 9,
+        "delta_deg": -4.84,
+        "delta_action": -0.2407
+      },
+      {
+        "joint": "right_hip_pitch_joint",
+        "idx": 6,
+        "delta_deg": 3.48,
+        "delta_action": 0.1109
+      },
+      {
+        "joint": "waist_roll_joint",
+        "idx": 13,
+        "delta_deg": -1.91,
+        "delta_action": -0.0758
+      },
+      {
+        "joint": "left_hip_yaw_joint",
+        "idx": 2,
+        "delta_deg": 1.65,
+        "delta_action": 0.0526
+      },
+      {
+        "joint": "left_hip_pitch_joint",
+        "idx": 0,
+        "delta_deg": -1.47,
+        "delta_action": -0.047
+      }
+    ],
+    "buckle": [
+      {
+        "joint": "right_hip_pitch_joint",
+        "idx": 6,
+        "delta_deg": -12.33,
+        "delta_action": -0.3932
+      },
+      {
+        "joint": "right_ankle_pitch_joint",
+        "idx": 10,
+        "delta_deg": -8.59,
+        "delta_action": -0.3417
+      },
+      {
+        "joint": "left_hip_pitch_joint",
+        "idx": 0,
+        "delta_deg": 7.37,
+        "delta_action": 0.2348
+      },
+      {
+        "joint": "left_ankle_pitch_joint",
+        "idx": 4,
+        "delta_deg": 5.62,
+        "delta_action": 0.2238
+      },
+      {
+        "joint": "waist_pitch_joint",
+        "idx": 14,
+        "delta_deg": 3.81,
+        "delta_action": 0.1517
+      }
+    ],
+    "vz_sink": [
+      {
+        "joint": "waist_pitch_joint",
+        "idx": 14,
+        "delta_deg": -4.61,
+        "delta_action": -0.1833
+      },
+      {
+        "joint": "left_knee_joint",
+        "idx": 3,
+        "delta_deg": -3.65,
+        "delta_action": -0.1816
+      },
+      {
+        "joint": "right_ankle_pitch_joint",
+        "idx": 10,
+        "delta_deg": 3.51,
+        "delta_action": 0.1395
+      },
+      {
+        "joint": "left_hip_roll_joint",
+        "idx": 1,
+        "delta_deg": 3.13,
+        "delta_action": 0.1556
+      },
+      {
+        "joint": "left_ankle_pitch_joint",
+        "idx": 4,
+        "delta_deg": 2.82,
+        "delta_action": 0.1122
+      }
+    ],
+    "preview_tall": [
+      {
+        "joint": "left_hip_yaw_joint",
+        "idx": 2,
+        "delta_deg": -7.63,
+        "delta_action": -0.2432
+      },
+      {
+        "joint": "left_knee_joint",
+        "idx": 3,
+        "delta_deg": -7.62,
+        "delta_action": -0.3791
+      },
+      {
+        "joint": "left_ankle_pitch_joint",
+        "idx": 4,
+        "delta_deg": 5.99,
+        "delta_action": 0.2383
+      },
+      {
+        "joint": "left_hip_pitch_joint",
+        "idx": 0,
+        "delta_deg": -5.53,
+        "delta_action": -0.1763
+      },
+      {
+        "joint": "left_hip_roll_joint",
+        "idx": 1,
+        "delta_deg": 5.32,
+        "delta_action": 0.2646
+      }
+    ]
+  },
+  "trace": [
+    {
+      "t": 9.48,
+      "pel_z": 0.754,
+      "ref_pel_z": 0.741,
+      "fz_L_bw": 0.77,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 32.0,
+      "ref_kneeL_deg": 39.3,
+      "tau_kneeL_nm": -4.3,
+      "kneeR_deg": 76.2,
+      "ref_kneeR_deg": 78.7,
+      "tau_kneeR_nm": 15.5
+    },
+    {
+      "t": 9.52,
+      "pel_z": 0.752,
+      "ref_pel_z": 0.734,
+      "fz_L_bw": 0.81,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 33.2,
+      "ref_kneeL_deg": 43.6,
+      "tau_kneeL_nm": -7.0,
+      "kneeR_deg": 60.4,
+      "ref_kneeR_deg": 59.6,
+      "tau_kneeR_nm": 9.9
+    },
+    {
+      "t": 9.56,
+      "pel_z": 0.745,
+      "ref_pel_z": 0.73,
+      "fz_L_bw": 0.82,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 40.4,
+      "ref_kneeL_deg": 49.2,
+      "tau_kneeL_nm": -15.3,
+      "kneeR_deg": 48.5,
+      "ref_kneeR_deg": 45.4,
+      "tau_kneeR_nm": 6.0
+    },
+    {
+      "t": 9.6,
+      "pel_z": 0.731,
+      "ref_pel_z": 0.726,
+      "fz_L_bw": 0.51,
+      "fz_R_bw": 4.98,
+      "kneeL_deg": 50.7,
+      "ref_kneeL_deg": 54.9,
+      "tau_kneeL_nm": -23.3,
+      "kneeR_deg": 40.5,
+      "ref_kneeR_deg": 37.3,
+      "tau_kneeR_nm": 2.0
+    },
+    {
+      "t": 9.64,
+      "pel_z": 0.721,
+      "ref_pel_z": 0.73,
+      "fz_L_bw": 0.25,
+      "fz_R_bw": 0.73,
+      "kneeL_deg": 59.0,
+      "ref_kneeL_deg": 58.5,
+      "tau_kneeL_nm": -13.9,
+      "kneeR_deg": 46.0,
+      "ref_kneeR_deg": 33.7,
+      "tau_kneeR_nm": -25.0
+    },
+    {
+      "t": 9.68,
+      "pel_z": 0.71,
+      "ref_pel_z": 0.733,
+      "fz_L_bw": 0.45,
+      "fz_R_bw": 0.66,
+      "kneeL_deg": 63.4,
+      "ref_kneeL_deg": 58.9,
+      "tau_kneeL_nm": -28.5,
+      "kneeR_deg": 49.5,
+      "ref_kneeR_deg": 33.5,
+      "tau_kneeR_nm": -10.9
+    },
+    {
+      "t": 9.72,
+      "pel_z": 0.705,
+      "ref_pel_z": 0.733,
+      "fz_L_bw": 0.73,
+      "fz_R_bw": 0.52,
+      "kneeL_deg": 63.1,
+      "ref_kneeL_deg": 56.5,
+      "tau_kneeL_nm": -41.8,
+      "kneeR_deg": 50.3,
+      "ref_kneeR_deg": 34.1,
+      "tau_kneeR_nm": -8.4
+    },
+    {
+      "t": 9.76,
+      "pel_z": 0.709,
+      "ref_pel_z": 0.734,
+      "fz_L_bw": 0.97,
+      "fz_R_bw": 0.25,
+      "kneeL_deg": 56.9,
+      "ref_kneeL_deg": 51.3,
+      "tau_kneeL_nm": -48.2,
+      "kneeR_deg": 46.3,
+      "ref_kneeR_deg": 36.8,
+      "tau_kneeR_nm": -3.1
+    },
+    {
+      "t": 9.8,
+      "pel_z": 0.723,
+      "ref_pel_z": 0.737,
+      "fz_L_bw": 0.93,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 43.2,
+      "ref_kneeL_deg": 44.4,
+      "tau_kneeL_nm": -34.0,
+      "kneeR_deg": 37.9,
+      "ref_kneeR_deg": 42.7,
+      "tau_kneeR_nm": 4.6
+    },
+    {
+      "t": 9.84,
+      "pel_z": 0.741,
+      "ref_pel_z": 0.74,
+      "fz_L_bw": 0.75,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 27.7,
+      "ref_kneeL_deg": 39.4,
+      "tau_kneeL_nm": -7.0,
+      "kneeR_deg": 33.7,
+      "ref_kneeR_deg": 50.7,
+      "tau_kneeR_nm": 2.3
+    },
+    {
+      "t": 9.88,
+      "pel_z": 0.761,
+      "ref_pel_z": 0.746,
+      "fz_L_bw": 0.54,
+      "fz_R_bw": 0.0,
+      "kneeL_deg": 19.6,
+      "ref_kneeL_deg": 39.7,
+      "tau_kneeL_nm": 14.2,
+      "kneeR_deg": 31.7,
+      "ref_kneeR_deg": 57.8,
+      "tau_kneeR_nm": 0.5
+    }
+  ],
+  "pressure_report": "2.08-2.14 s  up to 5 cm outside, load 0.9 BW, friction 0.2\n2.32-2.34 s  up to 6 cm outside, load 0.5 BW, friction 0.3\n4.54-4.60 s  up to 7 cm outside, load 0.6 BW, friction 0.1\n14.86-14.86 s  up to 6 cm outside, load 1.0 BW, friction 0.2\n16.28-16.28 s  up to 8 cm outside, load 0.6 BW, friction 0.2"
+}

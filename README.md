@@ -74,6 +74,10 @@ Each folder in `policies/` has:
 
 `sim.py` is the simulated robot, `policy.py` runs a network, `play.py` puts them together.
 
+## Training code
+
+[`training/`](training) has the 1 kHz simulator used for scoring, the PPO training code, and tools for editing a trained network's weights. It also has a backflip policy before and after editing. The write-up is [Editing a Humanoid Robot's Neural Network by Hand](https://richards.ai/papers/automation-weight-space-programming-humanoid).
+
 ## Where the dances come from
 
 The motions were estimated from public dance videos with [ExMR](https://huggingface.co/spaces/twehrbein/ExMR) and adapted to the robot. No footage or music is included. Thank you to the dancers:
@@ -89,4 +93,4 @@ Trained with [mjlab](https://github.com/mujocolab/mjlab), tested in [MuJoCo](htt
 
 ## Licence
 
-Code: MIT. Policies and motions: [CC BY-NC 4.0](LICENSE-MODELS), non-commercial use.
+Code: MIT. Policies, checkpoints and motions, including those in `training/`: [CC BY-NC 4.0](LICENSE-MODELS), non-commercial use.

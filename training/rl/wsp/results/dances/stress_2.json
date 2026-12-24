@@ -1,0 +1,278 @@
+{
+  "swim:base": {
+    "passed": 42,
+    "total": 44,
+    "by_family": {
+      "nominal": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "friction": {
+        "tested": 5,
+        "completed": 5,
+        "mean_fraction_danced": 1.0
+      },
+      "mass": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "motor strength": {
+        "tested": 3,
+        "completed": 3,
+        "mean_fraction_danced": 1.0
+      },
+      "delay": {
+        "tested": 4,
+        "completed": 2,
+        "mean_fraction_danced": 0.5052552552552553
+      },
+      "slope": {
+        "tested": 4,
+        "completed": 4,
+        "mean_fraction_danced": 1.0
+      },
+      "push": {
+        "tested": 8,
+        "completed": 8,
+        "mean_fraction_danced": 1.0
+      },
+      "mixed": {
+        "tested": 16,
+        "completed": 16,
+        "mean_fraction_danced": 1.0
+      }
+    }
+  },
+  "swim:arm_ridge": {
+    "passed": 42,
+    "total": 44,
+    "by_family": {
+      "nominal": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "friction": {
+        "tested": 5,
+        "completed": 5,
+        "mean_fraction_danced": 1.0
+      },
+      "mass": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "motor strength": {
+        "tested": 3,
+        "completed": 3,
+        "mean_fraction_danced": 1.0
+      },
+      "delay": {
+        "tested": 4,
+        "completed": 2,
+        "mean_fraction_danced": 0.511011011011011
+      },
+      "slope": {
+        "tested": 4,
+        "completed": 4,
+        "mean_fraction_danced": 1.0
+      },
+      "push": {
+        "tested": 8,
+        "completed": 8,
+        "mean_fraction_danced": 1.0
+      },
+      "mixed": {
+        "tested": 16,
+        "completed": 16,
+        "mean_fraction_danced": 1.0
+      }
+    }
+  },
+  "i_want_you_back_v2:wsp_s2": {
+    "passed": 42,
+    "total": 44,
+    "by_family": {
+      "nominal": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "friction": {
+        "tested": 5,
+        "completed": 5,
+        "mean_fraction_danced": 1.0
+      },
+      "mass": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "motor strength": {
+        "tested": 3,
+        "completed": 3,
+        "mean_fraction_danced": 1.0
+      },
+      "delay": {
+        "tested": 4,
+        "completed": 2,
+        "mean_fraction_danced": 0.5
+      },
+      "slope": {
+        "tested": 4,
+        "completed": 4,
+        "mean_fraction_danced": 1.0
+      },
+      "push": {
+        "tested": 8,
+        "completed": 8,
+        "mean_fraction_danced": 1.0
+      },
+      "mixed": {
+        "tested": 16,
+        "completed": 16,
+        "mean_fraction_danced": 1.0
+      }
+    }
+  },
+  "which_one_jyt:genlarge_zeroshot": {
+    "passed": 42,
+    "total": 44,
+    "by_family": {
+      "nominal": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "friction": {
+        "tested": 5,
+        "completed": 5,
+        "mean_fraction_danced": 1.0
+      },
+      "mass": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "motor strength": {
+        "tested": 3,
+        "completed": 3,
+        "mean_fraction_danced": 1.0
+      },
+      "delay": {
+        "tested": 4,
+        "completed": 2,
+        "mean_fraction_danced": 0.5260067114093959
+      },
+      "slope": {
+        "tested": 4,
+        "completed": 4,
+        "mean_fraction_danced": 1.0
+      },
+      "push": {
+        "tested": 8,
+        "completed": 8,
+        "mean_fraction_danced": 1.0
+      },
+      "mixed": {
+        "tested": 16,
+        "completed": 16,
+        "mean_fraction_danced": 1.0
+      }
+    }
+  },
+  "which_one_jyt:wsp_leg": {
+    "passed": 41,
+    "total": 44,
+    "by_family": {
+      "nominal": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "friction": {
+        "tested": 5,
+        "completed": 5,
+        "mean_fraction_danced": 1.0
+      },
+      "mass": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "motor strength": {
+        "tested": 3,
+        "completed": 2,
+        "mean_fraction_danced": 0.8814317673378076
+      },
+      "delay": {
+        "tested": 4,
+        "completed": 2,
+        "mean_fraction_danced": 0.5138422818791947
+      },
+      "slope": {
+        "tested": 4,
+        "completed": 4,
+        "mean_fraction_danced": 1.0
+      },
+      "push": {
+        "tested": 8,
+        "completed": 8,
+        "mean_fraction_danced": 1.0
+      },
+      "mixed": {
+        "tested": 16,
+        "completed": 16,
+        "mean_fraction_danced": 1.0
+      }
+    }
+  },
+  "which_one_jyt:wsp_leg_arm": {
+    "passed": 41,
+    "total": 44,
+    "by_family": {
+      "nominal": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "friction": {
+        "tested": 5,
+        "completed": 5,
+        "mean_fraction_danced": 1.0
+      },
+      "mass": {
+        "tested": 2,
+        "completed": 2,
+        "mean_fraction_danced": 1.0
+      },
+      "motor strength": {
+        "tested": 3,
+        "completed": 2,
+        "mean_fraction_danced": 0.8803131991051454
+      },
+      "delay": {
+        "tested": 4,
+        "completed": 2,
+        "mean_fraction_danced": 0.5260067114093959
+      },
+      "slope": {
+        "tested": 4,
+        "completed": 4,
+        "mean_fraction_danced": 1.0
+      },
+      "push": {
+        "tested": 8,
+        "completed": 8,
+        "mean_fraction_danced": 1.0
+      },
+      "mixed": {
+        "tested": 16,
+        "completed": 16,
+        "mean_fraction_danced": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "baseline_t_fall": 8.557000000000697,
+  "reclaim_mae_nom": 0.016247,
+  "results": [
+    {
+      "kp_knee": 0.0,
+      "kp_hip": 0.0,
+      "buckle_resp_deg": -1.67,
+      "complete": false,
+      "fall_or_end_s": 8.555,
+      "J": 314.255
+    },
+    {
+      "kp_knee": 0.25,
+      "kp_hip": 0.15,
+      "buckle_resp_deg": -3.77,
+      "complete": false,
+      "fall_or_end_s": 8.56,
+      "J": 307.719
+    },
+    {
+      "kp_knee": 0.5,
+      "kp_hip": 0.3,
+      "buckle_resp_deg": -5.88,
+      "complete": false,
+      "fall_or_end_s": 8.558,
+      "J": 287.081
+    },
+    {
+      "kp_knee": 0.75,
+      "kp_hip": 0.45,
+      "buckle_resp_deg": -7.98,
+      "complete": false,
+      "fall_or_end_s": 8.553,
+      "J": 294.93
+    },
+    {
+      "kp_knee": 1.0,
+      "kp_hip": 0.6,
+      "buckle_resp_deg": -10.09,
+      "complete": false,
+      "fall_or_end_s": 8.552,
+      "J": 291.308
+    }
+  ]
+}
