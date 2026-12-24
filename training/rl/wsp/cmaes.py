@@ -1,6 +1,6 @@
 """Antithetic Sep-CMA-ES optimizer for G1-29 Weight-Space Programming.
 
-Adapted from the Lagoon Racer boat-racing project with:
+Adapted from github.com/binaryninja/lagoon-racer-ai with:
   - Antithetic mirrored sampling ([+z, -z])
   - Exact elitism (slot 0 = current mean, slot 1 = all-time elite)
   - Clean serialization / resume state

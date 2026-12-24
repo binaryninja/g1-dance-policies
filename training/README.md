@@ -1,6 +1,6 @@
 # Training and weight editing
 
-The code behind [Editing a Humanoid Robot's Neural Network by Hand](https://richards.ai/papers/automation-weight-space-programming-humanoid): the 1 kHz simulator that scores every policy, the PPO training code, and the tools that edit a trained network's weights.
+The code behind [Softening a Robot Backflip by Editing Its Neural Network](https://richards.ai/papers/automation-weight-space-programming-humanoid): the 1 kHz simulator that scores every policy, the PPO training code, and the tools that edit a trained network's weights.
 
 Everything here is simulation. **None of it has run on a real robot.**
 
