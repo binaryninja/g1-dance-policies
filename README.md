@@ -76,7 +76,7 @@ Each folder in `policies/` has:
 
 ## Training code
 
-[`training/`](training) has the 1 kHz simulator used for scoring, the PPO training code, and tools for editing a trained network's weights. It also has a backflip policy before and after editing. The write-up is [Softening a Robot Backflip by Editing Its Neural Network](https://richards.ai/papers/automation-weight-space-programming-humanoid).
+[`training/`](training) has the 1 kHz simulator used for scoring, the PPO training code, and tools for editing a trained network's weights. It also has a backflip policy before and after editing, and one trained with only a real robot's sensors and late commands. There are two write-ups: [how the backflip was trained](https://richards.ai/papers/automation-sim2real-backflip-reinforcement-learning) and [how its landing was softened by editing the network](https://richards.ai/papers/automation-weight-space-programming-humanoid).
 
 ## Where the dances come from
 

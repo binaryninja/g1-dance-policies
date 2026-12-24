@@ -1,0 +1,694 @@
+{
+ "first": {
+  "nominal": {
+   "actual_flip": true,
+   "peak_landing_bw": 26.062,
+   "self_collision_ms": 95,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -349.63,
+   "final_pelvis_z": 0.759,
+   "peak_speed_pct": 172.706
+  },
+  "friction_0.5": {
+   "actual_flip": true,
+   "peak_landing_bw": 27.514,
+   "self_collision_ms": 95,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -350.556,
+   "final_pelvis_z": 0.76,
+   "peak_speed_pct": 174.185
+  },
+  "friction_0.6": {
+   "actual_flip": true,
+   "peak_landing_bw": 26.964,
+   "self_collision_ms": 95,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -350.152,
+   "final_pelvis_z": 0.758,
+   "peak_speed_pct": 172.654
+  },
+  "friction_1.0": {
+   "actual_flip": true,
+   "peak_landing_bw": 26.283,
+   "self_collision_ms": 96,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -349.463,
+   "final_pelvis_z": 0.758,
+   "peak_speed_pct": 171.734
+  },
+  "mass_96%": {
+   "actual_flip": true,
+   "peak_landing_bw": 26.699,
+   "self_collision_ms": 97,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -349.587,
+   "final_pelvis_z": 0.76,
+   "peak_speed_pct": 169.16
+  },
+  "mass_104%": {
+   "actual_flip": true,
+   "peak_landing_bw": 23.691,
+   "self_collision_ms": 93,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -349.523,
+   "final_pelvis_z": 0.758,
+   "peak_speed_pct": 172.94
+  },
+  "motors_90%": {
+   "actual_flip": true,
+   "peak_landing_bw": 20.211,
+   "self_collision_ms": 90,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -349.56,
+   "final_pelvis_z": 0.758,
+   "peak_speed_pct": 164.012
+  },
+  "motors_85%": {
+   "actual_flip": true,
+   "peak_landing_bw": 18.886,
+   "self_collision_ms": 208,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -350.802,
+   "final_pelvis_z": 0.761,
+   "peak_speed_pct": 156.528
+  },
+  "delay_4_lag_5": {
+   "actual_flip": true,
+   "peak_landing_bw": 30.819,
+   "self_collision_ms": 111,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -349.426,
+   "final_pelvis_z": 0.761,
+   "peak_speed_pct": 174.518
+  },
+  "delay_6_lag_6": {
+   "actual_flip": true,
+   "peak_landing_bw": 14.82,
+   "self_collision_ms": 305,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -348.246,
+   "final_pelvis_z": 0.743,
+   "peak_speed_pct": 144.495
+  },
+  "late_20ms": {
+   "actual_flip": true,
+   "peak_landing_bw": 18.338,
+   "self_collision_ms": 114,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -350.042,
+   "final_pelvis_z": 0.759,
+   "peak_speed_pct": 155.413
+  },
+  "late_30ms": {
+   "actual_flip": false,
+   "peak_landing_bw": 14.378,
+   "self_collision_ms": 267,
+   "non_foot_ground_ms": 2682,
+   "total_pitch_deg": -446.364,
+   "final_pelvis_z": 0.076,
+   "peak_speed_pct": 133.6
+  },
+  "late_40ms": {
+   "actual_flip": false,
+   "peak_landing_bw": 13.561,
+   "self_collision_ms": 628,
+   "non_foot_ground_ms": 2665,
+   "total_pitch_deg": -409.195,
+   "final_pelvis_z": 0.067,
+   "peak_speed_pct": 134.917
+  },
+  "late_50ms": {
+   "actual_flip": false,
+   "peak_landing_bw": 24.844,
+   "self_collision_ms": 848,
+   "non_foot_ground_ms": 1966,
+   "total_pitch_deg": -371.486,
+   "final_pelvis_z": 0.149,
+   "peak_speed_pct": 142.066
+  },
+  "slope_+1deg": {
+   "actual_flip": false,
+   "peak_landing_bw": 27.711,
+   "self_collision_ms": 96,
+   "non_foot_ground_ms": 2811,
+   "total_pitch_deg": -440.222,
+   "final_pelvis_z": 0.082,
+   "peak_speed_pct": 172.9
+  },
+  "slope_-1deg": {
+   "actual_flip": true,
+   "peak_landing_bw": 25.977,
+   "self_collision_ms": 95,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -349.623,
+   "final_pelvis_z": 0.74,
+   "peak_speed_pct": 175.824
+  },
+  "com_+2cm_fwd": {
+   "actual_flip": true,
+   "peak_landing_bw": 25.74,
+   "self_collision_ms": 96,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -348.735,
+   "final_pelvis_z": 0.756,
+   "peak_speed_pct": 178.807
+  },
+  "com_-2cm_back": {
+   "actual_flip": true,
+   "peak_landing_bw": 21.293,
+   "self_collision_ms": 95,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -350.227,
+   "final_pelvis_z": 0.761,
+   "peak_speed_pct": 161.347
+  },
+  "flat_sole_pads": {
+   "actual_flip": true,
+   "peak_landing_bw": 24.151,
+   "self_collision_ms": 96,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -350.115,
+   "final_pelvis_z": 0.76,
+   "peak_speed_pct": 171.539
+  }
+ },
+ "real_450": {
+  "nominal": {
+   "actual_flip": true,
+   "peak_landing_bw": 35.583,
+   "self_collision_ms": 497,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -355.96,
+   "final_pelvis_z": 0.732,
+   "peak_speed_pct": 197.165
+  },
+  "friction_0.5": {
+   "actual_flip": true,
+   "peak_landing_bw": 31.879,
+   "self_collision_ms": 466,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -363.827,
+   "final_pelvis_z": 0.732,
+   "peak_speed_pct": 219.444
+  },
+  "friction_0.6": {
+   "actual_flip": true,
+   "peak_landing_bw": 29.705,
+   "self_collision_ms": 471,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -360.177,
+   "final_pelvis_z": 0.732,
+   "peak_speed_pct": 213.939
+  },
+  "friction_1.0": {
+   "actual_flip": true,
+   "peak_landing_bw": 26.631,
+   "self_collision_ms": 511,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -351.242,
+   "final_pelvis_z": 0.732,
+   "peak_speed_pct": 173.602
+  },
+  "mass_96%": {
+   "actual_flip": true,
+   "peak_landing_bw": 47.129,
+   "self_collision_ms": 441,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -360.06,
+   "final_pelvis_z": 0.734,
+   "peak_speed_pct": 189.226
+  },
+  "mass_104%": {
+   "actual_flip": true,
+   "peak_landing_bw": 23.02,
+   "self_collision_ms": 587,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -348.066,
+   "final_pelvis_z": 0.73,
+   "peak_speed_pct": 175.587
+  },
+  "motors_90%": {
+   "actual_flip": true,
+   "peak_landing_bw": 21.866,
+   "self_collision_ms": 704,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -348.323,
+   "final_pelvis_z": 0.725,
+   "peak_speed_pct": 140.635
+  },
+  "motors_85%": {
+   "actual_flip": true,
+   "peak_landing_bw": 19.54,
+   "self_collision_ms": 863,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -347.163,
+   "final_pelvis_z": 0.733,
+   "peak_speed_pct": 135.881
+  },
+  "delay_4_lag_5": {
+   "actual_flip": false,
+   "peak_landing_bw": 25.346,
+   "self_collision_ms": 1010,
+   "non_foot_ground_ms": 1168,
+   "total_pitch_deg": -444.029,
+   "final_pelvis_z": 0.09,
+   "peak_speed_pct": 245.802
+  },
+  "delay_6_lag_6": {
+   "actual_flip": true,
+   "peak_landing_bw": 30.629,
+   "self_collision_ms": 506,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -362.134,
+   "final_pelvis_z": 0.729,
+   "peak_speed_pct": 262.307
+  },
+  "late_20ms": {
+   "actual_flip": true,
+   "peak_landing_bw": 39.692,
+   "self_collision_ms": 424,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -360.924,
+   "final_pelvis_z": 0.731,
+   "peak_speed_pct": 152.073
+  },
+  "late_30ms": {
+   "actual_flip": true,
+   "peak_landing_bw": 23.973,
+   "self_collision_ms": 349,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -364.432,
+   "final_pelvis_z": 0.732,
+   "peak_speed_pct": 162.352
+  },
+  "late_40ms": {
+   "actual_flip": true,
+   "peak_landing_bw": 24.061,
+   "self_collision_ms": 313,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -360.224,
+   "final_pelvis_z": 0.728,
+   "peak_speed_pct": 180.034
+  },
+  "late_50ms": {
+   "actual_flip": false,
+   "peak_landing_bw": 20.06,
+   "self_collision_ms": 2596,
+   "non_foot_ground_ms": 2317,
+   "total_pitch_deg": -252.299,
+   "final_pelvis_z": 0.282,
+   "peak_speed_pct": 176.718
+  },
+  "slope_+1deg": {
+   "actual_flip": false,
+   "peak_landing_bw": 27.471,
+   "self_collision_ms": 1707,
+   "non_foot_ground_ms": 1224,
+   "total_pitch_deg": -212.198,
+   "final_pelvis_z": 0.292,
+   "peak_speed_pct": 197.982
+  },
+  "slope_-1deg": {
+   "actual_flip": true,
+   "peak_landing_bw": 27.982,
+   "self_collision_ms": 473,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -357.568,
+   "final_pelvis_z": 0.708,
+   "peak_speed_pct": 197.693
+  },
+  "com_+2cm_fwd": {
+   "actual_flip": true,
+   "peak_landing_bw": 19.577,
+   "self_collision_ms": 950,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -350.274,
+   "final_pelvis_z": 0.731,
+   "peak_speed_pct": 134.296
+  },
+  "com_-2cm_back": {
+   "actual_flip": true,
+   "peak_landing_bw": 29.649,
+   "self_collision_ms": 399,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -367.094,
+   "final_pelvis_z": 0.735,
+   "peak_speed_pct": 190.307
+  },
+  "flat_sole_pads": {
+   "actual_flip": true,
+   "peak_landing_bw": 27.944,
+   "self_collision_ms": 495,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -351.788,
+   "final_pelvis_z": 0.733,
+   "peak_speed_pct": 198.175
+  }
+ },
+ "real_300": {
+  "nominal": {
+   "actual_flip": true,
+   "peak_landing_bw": 34.031,
+   "self_collision_ms": 522,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -360.619,
+   "final_pelvis_z": 0.734,
+   "peak_speed_pct": 218.881
+  },
+  "friction_0.5": {
+   "actual_flip": false,
+   "peak_landing_bw": 59.992,
+   "self_collision_ms": 1184,
+   "non_foot_ground_ms": 2242,
+   "total_pitch_deg": -380.484,
+   "final_pelvis_z": 0.064,
+   "peak_speed_pct": 221.618
+  },
+  "friction_0.6": {
+   "actual_flip": false,
+   "peak_landing_bw": 41.622,
+   "self_collision_ms": 2687,
+   "non_foot_ground_ms": 2549,
+   "total_pitch_deg": -222.612,
+   "final_pelvis_z": 0.289,
+   "peak_speed_pct": 228.935
+  },
+  "friction_1.0": {
+   "actual_flip": true,
+   "peak_landing_bw": 31.48,
+   "self_collision_ms": 548,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -355.882,
+   "final_pelvis_z": 0.735,
+   "peak_speed_pct": 208.183
+  },
+  "mass_96%": {
+   "actual_flip": true,
+   "peak_landing_bw": 49.099,
+   "self_collision_ms": 480,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -363.866,
+   "final_pelvis_z": 0.739,
+   "peak_speed_pct": 236.486
+  },
+  "mass_104%": {
+   "actual_flip": true,
+   "peak_landing_bw": 27.962,
+   "self_collision_ms": 539,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -353.619,
+   "final_pelvis_z": 0.734,
+   "peak_speed_pct": 175.262
+  },
+  "motors_90%": {
+   "actual_flip": true,
+   "peak_landing_bw": 26.602,
+   "self_collision_ms": 678,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -351.115,
+   "final_pelvis_z": 0.734,
+   "peak_speed_pct": 154.562
+  },
+  "motors_85%": {
+   "actual_flip": false,
+   "peak_landing_bw": 24.397,
+   "self_collision_ms": 3681,
+   "non_foot_ground_ms": 2828,
+   "total_pitch_deg": -229.301,
+   "final_pelvis_z": 0.258,
+   "peak_speed_pct": 150.346
+  },
+  "delay_4_lag_5": {
+   "actual_flip": false,
+   "peak_landing_bw": 26.928,
+   "self_collision_ms": 3509,
+   "non_foot_ground_ms": 3237,
+   "total_pitch_deg": -209.327,
+   "final_pelvis_z": 0.207,
+   "peak_speed_pct": 253.681
+  },
+  "delay_6_lag_6": {
+   "actual_flip": false,
+   "peak_landing_bw": 23.632,
+   "self_collision_ms": 2629,
+   "non_foot_ground_ms": 2980,
+   "total_pitch_deg": -238.707,
+   "final_pelvis_z": 0.271,
+   "peak_speed_pct": 186.5
+  },
+  "late_20ms": {
+   "actual_flip": true,
+   "peak_landing_bw": 33.259,
+   "self_collision_ms": 378,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -366.046,
+   "final_pelvis_z": 0.737,
+   "peak_speed_pct": 162.459
+  },
+  "late_30ms": {
+   "actual_flip": true,
+   "peak_landing_bw": 30.36,
+   "self_collision_ms": 365,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -369.855,
+   "final_pelvis_z": 0.734,
+   "peak_speed_pct": 166.309
+  },
+  "late_40ms": {
+   "actual_flip": true,
+   "peak_landing_bw": 24.606,
+   "self_collision_ms": 391,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -366.67,
+   "final_pelvis_z": 0.731,
+   "peak_speed_pct": 172.027
+  },
+  "late_50ms": {
+   "actual_flip": true,
+   "peak_landing_bw": 23.244,
+   "self_collision_ms": 446,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -362.838,
+   "final_pelvis_z": 0.735,
+   "peak_speed_pct": 181.301
+  },
+  "slope_+1deg": {
+   "actual_flip": false,
+   "peak_landing_bw": 27.936,
+   "self_collision_ms": 1131,
+   "non_foot_ground_ms": 2527,
+   "total_pitch_deg": -238.082,
+   "final_pelvis_z": 0.186,
+   "peak_speed_pct": 210.396
+  },
+  "slope_-1deg": {
+   "actual_flip": false,
+   "peak_landing_bw": 41.158,
+   "self_collision_ms": 2748,
+   "non_foot_ground_ms": 2892,
+   "total_pitch_deg": -212.447,
+   "final_pelvis_z": 0.274,
+   "peak_speed_pct": 250.195
+  },
+  "com_+2cm_fwd": {
+   "actual_flip": true,
+   "peak_landing_bw": 23.575,
+   "self_collision_ms": 1059,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -357.536,
+   "final_pelvis_z": 0.735,
+   "peak_speed_pct": 149.023
+  },
+  "com_-2cm_back": {
+   "actual_flip": true,
+   "peak_landing_bw": 36.758,
+   "self_collision_ms": 488,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -370.56,
+   "final_pelvis_z": 0.738,
+   "peak_speed_pct": 202.283
+  },
+  "flat_sole_pads": {
+   "actual_flip": true,
+   "peak_landing_bw": 39.919,
+   "self_collision_ms": 505,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -360.062,
+   "final_pelvis_z": 0.737,
+   "peak_speed_pct": 226.656
+  }
+ },
+ "taught": {
+  "nominal": {
+   "actual_flip": true,
+   "peak_landing_bw": 21.504,
+   "self_collision_ms": 96,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -348.05,
+   "final_pelvis_z": 0.774,
+   "peak_speed_pct": 175.75
+  },
+  "friction_0.5": {
+   "actual_flip": false,
+   "peak_landing_bw": 20.694,
+   "self_collision_ms": 96,
+   "non_foot_ground_ms": 100,
+   "total_pitch_deg": -412.784,
+   "final_pelvis_z": 0.176,
+   "peak_speed_pct": 178.515
+  },
+  "friction_0.6": {
+   "actual_flip": true,
+   "peak_landing_bw": 21.401,
+   "self_collision_ms": 96,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -348.884,
+   "final_pelvis_z": 0.777,
+   "peak_speed_pct": 176.893
+  },
+  "friction_1.0": {
+   "actual_flip": true,
+   "peak_landing_bw": 20.653,
+   "self_collision_ms": 97,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -348.087,
+   "final_pelvis_z": 0.771,
+   "peak_speed_pct": 176.663
+  },
+  "mass_96%": {
+   "actual_flip": false,
+   "peak_landing_bw": 18.167,
+   "self_collision_ms": 201,
+   "non_foot_ground_ms": 2647,
+   "total_pitch_deg": -424.054,
+   "final_pelvis_z": 0.083,
+   "peak_speed_pct": 196.253
+  },
+  "mass_104%": {
+   "actual_flip": true,
+   "peak_landing_bw": 23.825,
+   "self_collision_ms": 95,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -347.936,
+   "final_pelvis_z": 0.764,
+   "peak_speed_pct": 175.083
+  },
+  "motors_90%": {
+   "actual_flip": true,
+   "peak_landing_bw": 23.135,
+   "self_collision_ms": 91,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -347.986,
+   "final_pelvis_z": 0.769,
+   "peak_speed_pct": 167.892
+  },
+  "motors_85%": {
+   "actual_flip": true,
+   "peak_landing_bw": 17.481,
+   "self_collision_ms": 148,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -348.017,
+   "final_pelvis_z": 0.768,
+   "peak_speed_pct": 158.087
+  },
+  "delay_4_lag_5": {
+   "actual_flip": false,
+   "peak_landing_bw": 20.931,
+   "self_collision_ms": 308,
+   "non_foot_ground_ms": 2659,
+   "total_pitch_deg": -415.988,
+   "final_pelvis_z": 0.079,
+   "peak_speed_pct": 179.148
+  },
+  "delay_6_lag_6": {
+   "actual_flip": false,
+   "peak_landing_bw": 32.733,
+   "self_collision_ms": 268,
+   "non_foot_ground_ms": 1914,
+   "total_pitch_deg": -478.072,
+   "final_pelvis_z": 0.084,
+   "peak_speed_pct": 180.575
+  },
+  "late_20ms": {
+   "actual_flip": true,
+   "peak_landing_bw": 14.367,
+   "self_collision_ms": 169,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -349.722,
+   "final_pelvis_z": 0.764,
+   "peak_speed_pct": 152.898
+  },
+  "late_30ms": {
+   "actual_flip": false,
+   "peak_landing_bw": 13.718,
+   "self_collision_ms": 281,
+   "non_foot_ground_ms": 1352,
+   "total_pitch_deg": -303.921,
+   "final_pelvis_z": 0.127,
+   "peak_speed_pct": 187.269
+  },
+  "late_40ms": {
+   "actual_flip": false,
+   "peak_landing_bw": 10.9,
+   "self_collision_ms": 772,
+   "non_foot_ground_ms": 2921,
+   "total_pitch_deg": -469.897,
+   "final_pelvis_z": 0.062,
+   "peak_speed_pct": 142.564
+  },
+  "late_50ms": {
+   "actual_flip": false,
+   "peak_landing_bw": 19.93,
+   "self_collision_ms": 1078,
+   "non_foot_ground_ms": 2587,
+   "total_pitch_deg": -202.62,
+   "final_pelvis_z": 0.126,
+   "peak_speed_pct": 146.501
+  },
+  "slope_+1deg": {
+   "actual_flip": false,
+   "peak_landing_bw": 21.035,
+   "self_collision_ms": 587,
+   "non_foot_ground_ms": 2690,
+   "total_pitch_deg": -435.82,
+   "final_pelvis_z": 0.087,
+   "peak_speed_pct": 177.457
+  },
+  "slope_-1deg": {
+   "actual_flip": true,
+   "peak_landing_bw": 19.991,
+   "self_collision_ms": 96,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -345.332,
+   "final_pelvis_z": 0.719,
+   "peak_speed_pct": 189.711
+  },
+  "com_+2cm_fwd": {
+   "actual_flip": true,
+   "peak_landing_bw": 26.739,
+   "self_collision_ms": 97,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -346.856,
+   "final_pelvis_z": 0.773,
+   "peak_speed_pct": 218.156
+  },
+  "com_-2cm_back": {
+   "actual_flip": true,
+   "peak_landing_bw": 23.597,
+   "self_collision_ms": 97,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -350.858,
+   "final_pelvis_z": 0.771,
+   "peak_speed_pct": 164.413
+  },
+  "flat_sole_pads": {
+   "actual_flip": true,
+   "peak_landing_bw": 24.849,
+   "self_collision_ms": 96,
+   "non_foot_ground_ms": 0,
+   "total_pitch_deg": -345.454,
+   "final_pelvis_z": 0.758,
+   "peak_speed_pct": 174.91
+  }
+ }
+}
